@@ -1,0 +1,23 @@
+# Arquivos temporários do Python.
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais e configurações locais.
+.venv/
+venv/
+.env
+
+# Banco de dados local e arquivos de teste.
+instance/
+*.sqlite3
+*.db
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Arquivos temporários do editor e do sistema.
+.vscode/
+.idea/
+*.log
+Thumbs.db
