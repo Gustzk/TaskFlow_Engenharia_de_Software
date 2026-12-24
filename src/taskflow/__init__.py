@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-from flask import Flask
+from flask import Flask, render_template
 
 
 def create_app(test_config=None):
@@ -34,5 +34,10 @@ def create_app(test_config=None):
     def health_check():
         """Confirma que a aplicação está ativa."""
         return {"status": "ok", "aplicacao": "TaskFlow"}
+
+    @app.get("/")
+    def pagina_inicial():
+        """Abre a tela principal de gerenciamento de tarefas."""
+        return render_template("tarefas.html")
 
     return app
