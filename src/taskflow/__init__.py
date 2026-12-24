@@ -26,6 +26,10 @@ def create_app(test_config=None):
     with app.app_context():
         db.init_db()
 
+    from .tasks import bp as tarefas_bp
+
+    app.register_blueprint(tarefas_bp)
+
     @app.get("/health")
     def health_check():
         """Confirma que a aplicação está ativa."""
